@@ -1,0 +1,13 @@
+{
+  "name": "ak-suu-architecture-guide",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editorial tourist site and shared guide bots for Ak-Suu.",
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "telegram": "node bot/telegram-bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
